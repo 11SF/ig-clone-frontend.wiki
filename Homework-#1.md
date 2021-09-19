@@ -46,7 +46,7 @@
 
 ## ขั้นตอนการ Deploy
 
-### เริ่มจาก Backend
+### Backend
 
 1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-backend
 
@@ -63,7 +63,7 @@
 ***
 
 
-### ต่อไปจะเป็นส่วนของ Frontend
+### Frontend
 
 1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-frontend
 
