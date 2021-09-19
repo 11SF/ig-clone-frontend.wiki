@@ -83,7 +83,7 @@
 
 ***
 
-### ขั้นต่อไปคือการ Config ค่าในตัว EC2
+### Config ค่าในตัว EC2
 
 ต้องทำการ Config ในส่วนของ Security groups เพื่อทำการกำหนด Inbound rules 
 
