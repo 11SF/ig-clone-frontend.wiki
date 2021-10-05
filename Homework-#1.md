@@ -95,7 +95,7 @@
 
 จะได้โฟลเดอร์ build ออกมา
 
-4. ใช้คำสั่ง `pm2 serve build 3000 --spa`. เพื่อ run Process กำหนด Port = 3000 และ --spa เพื่อบอก PM2 ว่าเป็นรูปแบบ Single Page Application
+4. ใช้คำสั่ง `pm2 serve build 3000 --spa` --name "ig-clone-frontend". เพื่อ run Process กำหนด Port = 3000 และ --spa เพื่อบอก PM2 ว่าเป็นรูปแบบ Single Page Application
 
 ![front](https://cdn.discordapp.com/attachments/557626019247423508/889088893905936394/unknown.png)
 
