@@ -50,7 +50,9 @@
 
 1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-backend
 
-2. เพิ่ม Allow domain ของ FrontEnt ในตัว BackEnd เพื่อป้องกันการเกิด CORS Policy ซึ่งจะต้องใส่ http://(public ip ของ ec2 ที่เราทำการ deploy):3000
+2. เพิ่ม Allow domain ของ FrontEnt ในตัว BackEnd เพื่อป้องกันการเกิด CORS Policy ซึ่งจะต้องใส่ 
+
+`http://(public ip ของ ec2 ที่เราทำการ deploy):3000`
 
 ![cors](https://cdn.discordapp.com/attachments/557626019247423508/889096212450525194/unknown.png)
 
