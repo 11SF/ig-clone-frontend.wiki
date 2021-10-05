@@ -48,7 +48,9 @@
 
 ### Backend
 
-1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-backend
+1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-backend และใช้คำสั่ง
+
+`nano index.js`
 
 2. เพิ่ม Allow domain ของ FrontEnt ในตัว BackEnd เพื่อป้องกันการเกิด CORS Policy ซึ่งจะต้องใส่ 
 
