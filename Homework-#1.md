@@ -54,7 +54,21 @@
 
 ![cors](https://cdn.discordapp.com/attachments/557626019247423508/889096212450525194/unknown.png)
 
-3. ใช้คำสั่ง `pm2 start index.js --name "ig-clone-backend"` เพื่อรันตัว index.js ขึ้นมา และใช้ --name เพื่อตั้งชื่อโปรเจคในตัว pm2
+3. เพิ่มไฟล์ .env
+
+พิมพ์คำสั่ง `nano .env` และ copy ข้อความตามด้านล่างลงไป หลังจากนั้น save ไปที่ root directory ของ project backend
+
+`PORT = 3001`
+
+`DB_USERNAME = "mentos"`
+
+`DB_PASSWORD = "dbD9wlpvKVZaZLDa"`
+
+`DB_NAME = "ig-clone"`
+
+`TOKEN_KEY = alsjfdlsfm,cx,vpoewjofjl;szdfoq33r0-3qwl;j`
+
+4. ใช้คำสั่ง `pm2 start index.js --name "ig-clone-backend"` เพื่อรันตัว index.js ขึ้นมา และใช้ --name เพื่อตั้งชื่อโปรเจคในตัว pm2
 
 ![deployBack](https://cdn.discordapp.com/attachments/557626019247423508/889082368571375626/unknown.png)
 
