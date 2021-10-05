@@ -54,7 +54,7 @@
 
 2. เพิ่ม Allow domain ของ FrontEnt ในตัว BackEnd เพื่อป้องกันการเกิด CORS Policy ซึ่งจะต้องใส่ 
 
-`http://(public ip ของ ec2 ที่เราทำการ deploy):3000`
+`http://(public ip ของ ec2 ที่เราทำการ deploy):3000` ในส่วนของ Access-Control-Allow-Origin
 
 ![cors](https://cdn.discordapp.com/attachments/557626019247423508/889096212450525194/unknown.png)
 
