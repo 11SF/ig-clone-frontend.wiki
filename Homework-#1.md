@@ -16,7 +16,7 @@
 ในการ Deploy เราจะทำการ Deploy ทั้งสองส่วนขึ้นไปยัง EC2 ตัวเดียวกัน จึงจะนำตัว PM2 ซึ่งเป็น Process Management ที่จะทำให้การจัดการ Process ของแต่ละส่วนทำได้ง่ายขึ้นมาใช้ในการ Deploy ในครั้งนี้ด้วย
 
 ### วิธีติดตั้ง PM2
-`npm install -g pm2`
+`sudo npm install -g pm2`
 ***
 
 
