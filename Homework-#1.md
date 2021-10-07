@@ -87,7 +87,7 @@
 
 2. ทำการเปลี่ยน Link api ในไฟล์ src/axios.js ให้เรียกไปยังตัวที่อยู่บน EC2 แทน ซึ่งจะเป็น 
 
-url : `http://(public ip ของ ec2 ที่ใช้):3001`
+url : `http://(public ip ของ ec2 ที่ใช้):3001/api` ลงไปที่ baseURL
 
 ![fetchApi](https://cdn.discordapp.com/attachments/557626019247423508/889095430204428308/unknown.png)
 
