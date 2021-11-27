@@ -48,17 +48,9 @@
 
 ### Backend
 
-1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-backend และใช้คำสั่ง
+1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-backend 
 
-`nano index.js`
-
-2. เพิ่ม Allow domain ของ FrontEnt ในตัว BackEnd เพื่อป้องกันการเกิด CORS Policy ซึ่งจะต้องใส่ 
-
-`http://(public ip ของ ec2 ที่เราทำการ deploy):3000` ในส่วนของ Access-Control-Allow-Origin
-
-![cors](https://cdn.discordapp.com/attachments/557626019247423508/889096212450525194/unknown.png)
-
-3. เพิ่มไฟล์ .env
+2. เพิ่มไฟล์ .env
 
 พิมพ์คำสั่ง `nano .env` และ copy ข้อความตามด้านล่างลงไป หลังจากนั้น save ไปที่ root directory ของ project backend
 
@@ -72,7 +64,7 @@
 
 `TOKEN_KEY = alsjfdlsfm,cx,vpoewjofjl;szdfoq33r0-3qwl;j`
 
-4. ใช้คำสั่ง `pm2 start index.js --name "ig-clone-backend"` เพื่อรันตัว index.js ขึ้นมา และใช้ --name เพื่อตั้งชื่อโปรเจคในตัว pm2
+3. ใช้คำสั่ง `pm2 start index.js --name "ig-clone-backend"` เพื่อรันตัว index.js ขึ้นมา และใช้ --name เพื่อตั้งชื่อโปรเจคในตัว pm2
 
 ![deployBack](https://cdn.discordapp.com/attachments/557626019247423508/889082368571375626/unknown.png)
 
@@ -85,7 +77,7 @@
 
 1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-frontend
 
-2. ทำการเปลี่ยน Link api ในไฟล์ src/axios.js ให้เรียกไปยังตัวที่อยู่บน EC2 แทน ซึ่งจะเป็น 
+2. ทำการเปลี่ยน Link api ในไฟล์ src/axios.js ให้เรียกไปยังตัวที่อยู่บน EC2 แทน โดยใช้คำสั่ง `nano src/axios.js` โดยจะเปลี่ยน 
 
 url : `http://(public ip ของ ec2 ที่ใช้):3001/api` ลงไปที่ baseURL
 
