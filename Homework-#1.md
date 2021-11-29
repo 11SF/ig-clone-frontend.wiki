@@ -77,19 +77,13 @@
 
 1. เข้าไปยังโฟลเดอร์โปรเจค ig-clone-frontend
 
-2. ทำการเปลี่ยน Link api ในไฟล์ src/axios.js ให้เรียกไปยังตัวที่อยู่บน EC2 แทน โดยใช้คำสั่ง `nano src/axios.js` โดยจะเปลี่ยน 
-
-url : `http://(public ip ของ ec2 ที่ใช้):3001/api` ลงไปที่ baseURL
-
-![fetchApi](https://cdn.discordapp.com/attachments/557626019247423508/889095430204428308/unknown.png)
-
-3. ใช้คำสั่ง `npm run build` เพื่อ build ตัวโปรเจค react ก่อน
+2. ใช้คำสั่ง `npm run build` เพื่อ build ตัวโปรเจค react ก่อน
 
 ![build](https://cdn.discordapp.com/attachments/557626019247423508/889085273508544522/unknown.png)
 
 จะได้โฟลเดอร์ build ออกมา
 
-4. ใช้คำสั่ง `pm2 serve build 3000 --spa --name "ig-clone-frontend"` เพื่อ run Process กำหนด Port = 3000 และ --spa เพื่อบอก PM2 ว่าเป็นรูปแบบ Single Page Application
+3. ใช้คำสั่ง `pm2 serve build 3000 --spa --name "ig-clone-frontend"` เพื่อ run Process กำหนด Port = 3000 และ --spa เพื่อบอก PM2 ว่าเป็นรูปแบบ Single Page Application
 
 ![front](https://cdn.discordapp.com/attachments/557626019247423508/889088893905936394/unknown.png)
 
