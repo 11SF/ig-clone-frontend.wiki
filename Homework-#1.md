@@ -7,7 +7,7 @@
 
 ซึ่งทั้งสองส่วนนั้นจะใช้ NodeJS เป็น runtime enviroment ดังนั้น เราต้องติดตั้งตัว nodejs ลงบนเครื่อง EC2 ของเราก่อน
 ### วิธีติดตั้ง NodeJS
-* เลือก Version NodeJS ที่จะทำการติดตั้ง : `curl --silent --location https://rpm.nodesource.com/setup_14.x | bash -` 
+* เลือก Version NodeJS ที่จะทำการติดตั้ง : `curl -sL https://rpm.nodesource.com/setup_14.x | sudo -E bash -` 
 
 * ทำการติดตั้ง :  `sudo yum install -y nodejs`
 
